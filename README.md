@@ -1,7 +1,7 @@
 <!-- readme:product -->
-# mirror-repo
+# Aixel Mirror Repo
 
-A composite GitHub Action that force-pushes branches from the current repository to a mirror repository using an SSH deploy key.
+The `mirror-repo` repository is a composite GitHub Action that force-pushes branches from the current repository to a mirror repository using an SSH deploy key.
 It is the one source for the per-repository "sync to mirror" workflows; its sibling [`mirror-subtree`](https://github.com/aixelindonesia/mirror-subtree) mirrors one subdirectory.
 
 <!-- readme:contents -->
